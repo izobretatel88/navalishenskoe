@@ -1,5 +1,5 @@
 :HL["/navalishenskoe/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/navalishenskoe/_next/static/media/9766a7e9e2e0ad5a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/navalishenskoe/_next/static/css/3cd8182108f8b075.css","style"]
+:HL["/navalishenskoe/_next/static/css/9d6062254bc01686.css","style"]
 :HL["/navalishenskoe/_next/static/css/2143632d7935936d.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"konkurs","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"b91utV8czKOAMlQfx0fIm"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"konkurs","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"B_udwziLqENTx6_-To6XH"}
